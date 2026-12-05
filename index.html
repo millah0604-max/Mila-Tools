@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mila's Tools</title>
+  <style>
+    :root {
+      --bg: #100c18;
+      --card: #1a1428;
+      --text: #f6f2ff;
+      --muted: #b7a8d6;
+      --accent: #8b5cf6;
+      --accent-soft: #c4b5fd;
+      --line: rgba(167, 139, 250, 0.28);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      background:
+        radial-gradient(900px 420px at 50% -8%, #3b2468 0%, transparent 70%),
+        var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 72px 24px 56px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.5rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+    }
+    .lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+    a {
+      display: block;
+      padding: 16px 18px;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    a:hover,
+    a:focus-visible {
+      border-color: var(--accent);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.28);
+    }
+    strong {
+      display: block;
+      color: var(--accent-soft);
+      font-family: system-ui, sans-serif;
+      font-size: 1.05rem;
+    }
+    span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-family: system-ui, sans-serif;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mila's Tools</h1>
+    <p class="lead">Backup copies of the single-file tools.</p>
+    <ul>
+      <li>
+        <a href="builder/">
+          <strong>Mila Builder</strong>
+          <span>Page builder</span>
+        </a>
+      </li>
+      <li>
+        <a href="code/">
+          <strong>Mila Code</strong>
+          <span>HTML, CSS, and JavaScript editor</span>
+        </a>
+      </li>
+      <li>
+        <a href="skills/">
+          <strong>Mila Skills Archive</strong>
+          <span>Browser-saved skills library</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
