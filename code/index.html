@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mila Code</title>
+  <!-- mila-code-marker: 2026-11-18-logo -->
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/codemirror.min.css" />
+  <style>
+:root {
+  --navy: #070D1C;
+  --blue: #01B2FD;
+  --purple: #7D7DF3;
+  --bg: #070D1C;
+  --panel: #101228;
+  --panel-2: #141A32;
+  --panel-3: #1A2240;
+  --line: #1C2A4A;
+  --line-2: #243554;
+  --text: #F4F7FF;
+  --muted: #9AA3C2;
+  --ok: #3DDC97;
+  --warn: #F5C16C;
+  --danger: #FF6B8A;
+  --top: 52px;
+  --shadow: 0 16px 40px -20px rgba(0,0,0,.6);
+  --radius: 10px;
+  --font-ui: "Manrope", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-ui); }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+#app { height: 100%; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+
+/* Top bar */
+.topbar {
+  height: var(--top); flex: 0 0 var(--top);
+  display: flex; align-items: center; gap: 8px;
+  padding: 0 10px 0 8px;
+  background: linear-gradient(90deg, #070D1C 0%, #0B1630 55%, #12102A 100%);
+  border-bottom: 1px solid var(--line);
+  z-index: 20;
+}
+.icon-btn, .text-btn {
+  height: 32px; border: 1px solid transparent; background: transparent;
+  color: var(--text); border-radius: 8px; display: inline-flex; align-items: center; justify-content: center;
+  gap: 6px; padding: 0 10px; font-size: 12.5px; font-weight: 650; white-space: nowrap;
+}
+.icon-btn { width: 32px; padding: 0; color: var(--muted); }
+.icon-btn:hover, .text-btn:hover { background: rgba(255,255,255,.06); color: var(--text); }
+.text-btn.primary {
+  background: linear-gradient(90deg, var(--blue), var(--purple));
+  color: #071018; border: 0; font-weight: 800;
+}
+.text-btn.primary:hover { filter: brightness(1.08); }
+.text-btn.on, .icon-btn.on { background: rgba(1,178,253,.12); color: var(--blue); border-color: rgba(1,178,253,.3); }
+.logo {
+  display: flex; align-items: center; gap: 8px;
+  font-family: Sora, var(--font-ui); font-weight: 800; letter-spacing: -.03em;
+  font-size: 15px; padding: 0 6px 0 2px; user-select: none;
+}
+.logo .app-logo {
+  width: 32px; height: 32px; object-fit: contain;
+  display: block; flex: 0 0 auto; border-radius: 50%;
+}
+#pen-title {
+  min-width: 120px; max-width: 240px; flex: 0 1 220px;
+  height: 32px; background: rgba(255,255,255,.04);
+  border: 1px solid var(--line); border-radius: 8px;
+  padding: 0 10px; font-weight: 650; font-size: 13px;
+}
+#pen-title:focus { outline: 0; border-color: var(--blue); }
+.seg {
+  display: flex; background: rgba(255,255,255,.04);
+  border: 1px solid var(--line); border-radius: 9px; padding: 2px; gap: 1px;
+}
+.seg button {
+  height: 26px; padding: 0 10px; border: 0; background: transparent;
+  border-radius: 7px; font-size: 12px; font-weight: 700; color: var(--muted);
+}
+.seg button.on { background: #18233C; color: var(--text); box-shadow: 0 0 0 1px rgba(1,178,253,.25); }
+#save-state { font-size: 11px; font-weight: 700; color: var(--muted); padding: 0 8px; height: 32px; display: inline-flex; align-items: center; min-width: 0; }
+#save-state.ok { color: var(--ok); }
+#save-state.dirty { color: var(--warn); }
+.top-spacer { flex: 1; }
+.kbd { font-family: var(--font-mono); font-size: 10px; font-weight: 600; opacity: .7; margin-left: 4px; }
+
+/* Workspace */
+#work { flex: 1; display: flex; min-height: 0; position: relative; }
+#sidebar {
+  width: 280px; flex: 0 0 280px; min-width: 0;
+  background: var(--panel); border-right: 1px solid var(--line);
+  display: flex; flex-direction: column; min-height: 0;
+}
+#sidebar.hidden { display: none; }
+.sb-head { padding: 12px 12px 8px; display: flex; align-items: center; justify-content: space-between; }
+.sb-head h2 { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 800; }
+.sb-tools { padding: 0 12px 10px; display: flex; flex-direction: column; gap: 8px; }
+.search {
+  display: flex; align-items: center; gap: 6px; height: 32px;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 0 8px;
+}
+.search input { flex: 1; border: 0; background: transparent; outline: none; font-size: 12.5px; min-width: 0; }
+.sb-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.sb-row .text-btn, .sb-row select {
+  height: 28px; font-size: 11.5px; padding: 0 8px;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 7px;
+}
+.sb-row select { color: var(--text); }
+.sb-note { font-size: 11px; line-height: 1.4; color: var(--muted); padding: 0 12px 8px; }
+#pen-list { flex: 1; overflow: auto; padding: 0 8px 16px; display: flex; flex-direction: column; gap: 6px; }
+.pen-card {
+  text-align: left; background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 10px; padding: 8px 8px 8px 10px; color: inherit; cursor: grab;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.pen-card:hover { border-color: var(--line-2); }
+.pen-card.on { border-color: var(--blue); box-shadow: 0 0 0 1px rgba(1,178,253,.35); }
+.pen-card.dragging { opacity: .5; }
+.pen-card .pt { font-weight: 750; font-size: 13px; line-height: 1.3; }
+.pen-card .pm { font-size: 11px; color: var(--muted); }
+.pen-card .pa { display: flex; gap: 4px; flex-wrap: wrap; }
+.pen-card .pa button {
+  height: 22px; padding: 0 6px; font-size: 10.5px; font-weight: 700;
+  border-radius: 6px; border: 1px solid var(--line); background: var(--panel-3);
+}
+.pen-card .pa button.danger { color: var(--danger); }
+.pen-card.preview .snip {
+  font-family: var(--font-mono); font-size: 10px; color: var(--muted);
+  background: #070D1C; border-radius: 6px; padding: 6px; white-space: pre; overflow: hidden;
+  max-height: 56px; line-height: 1.35;
+}
+.view-toggle { display: flex; gap: 0; }
+.view-toggle button { flex: 1; }
+
+/* Main + editors */
+#main { flex: 1; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+#editors {
+  display: flex; min-height: 0; height: 45%;
+  background: var(--bg); border-bottom: 0;
+}
+#editors.canvas-hide { display: none; }
+.ed-pane { flex: 1 1 0; min-width: 80px; display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--line); }
+.ed-pane:last-of-type { border-right: 0; }
+.ed-pane.collapsed { flex: 0 0 36px; min-width: 36px; }
+.ed-pane.collapsed .CodeMirror, .ed-pane.collapsed .ed-sub { display: none; }
+.ed-head {
+  flex: 0 0 34px; height: 34px; display: flex; align-items: center; gap: 6px;
+  padding: 0 6px 0 10px; background: var(--panel-2); border-bottom: 1px solid var(--line);
+  font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+}
+.ed-head .lab { color: var(--blue); }
+.ed-pane[data-kind="css"] .lab { color: #C4B5FD; }
+.ed-pane[data-kind="js"] .lab { color: #F5C16C; }
+.ed-head .grow { flex: 1; }
+.ed-head label { font-weight: 650; letter-spacing: 0; text-transform: none; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; font-size: 11px; }
+.ed-head .icon-btn { width: 26px; height: 26px; }
+.gutter-v, .gutter-h {
+  background: var(--line); position: relative; z-index: 5;
+}
+.gutter-v { flex: 0 0 6px; cursor: col-resize; }
+.gutter-h { flex: 0 0 6px; cursor: row-resize; }
+.gutter-v:hover, .gutter-h:hover, .gutter-v.drag, .gutter-h.drag { background: var(--blue); }
+.cm-s-mila, .cm-s-mila.CodeMirror { color: #E8EEFF; background: #070D1C !important; }
+.CodeMirror {
+  flex: 1; height: auto; font-family: var(--font-mono); font-size: 13px; line-height: 1.5;
+  background: #070D1C !important; color: #E8EEFF;
+}
+.CodeMirror-cursor { border-left: 2px solid var(--blue); }
+.CodeMirror-gutters { background: #070D1C !important; border-right: 1px solid var(--line) !important; }
+.CodeMirror-linenumber { color: #3A4A6A; }
+.cm-s-mila span.cm-tag { color: #7DD3FC; }
+.cm-s-mila span.cm-attribute { color: #C4B5FD; }
+.cm-s-mila span.cm-string { color: #86EFB8; }
+.cm-s-mila span.cm-comment { color: #667399; font-style: italic; }
+.cm-s-mila span.cm-keyword { color: #F5A3C7; }
+.cm-s-mila span.cm-def { color: #FDE68A; }
+.cm-s-mila span.cm-number { color: #FDA4AF; }
+.cm-s-mila span.cm-variable { color: #E8EEFF; }
+.cm-s-mila span.cm-property { color: #A5B4FC; }
+.cm-s-mila span.cm-atom { color: #7DD3FC; }
+.cm-s-mila span.cm-operator { color: #9AA3C2; }
+.cm-s-mila span.cm-qualifier, .cm-s-mila span.cm-builtin { color: #7D7DF3; }
+.cm-s-mila .CodeMirror-selected { background: rgba(1,178,253,.18); }
+.CodeMirror-scroll { min-height: 80px; }
+
+/* Result */
+#result {
+  flex: 1 1 auto; min-height: 220px; display: flex; flex-direction: column; background: #050814;
+}
+.res-head {
+  flex: 0 0 40px; height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 8px;
+  background: var(--panel-2); border-bottom: 1px solid var(--line); border-top: 1px solid var(--line);
+  flex-wrap: nowrap;
+}
+.res-head .lab { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.res-stage { flex: 1; min-height: 0; position: relative; display: flex; align-items: center; justify-content: center; overflow: auto; background:
+  linear-gradient(180deg, #08101F, #050814);
+}
+.device-frame {
+  background: #0A1020; border: 1px solid var(--line-2); border-radius: 16px;
+  box-shadow: 0 30px 60px -28px rgba(0,0,0,.8), 0 0 0 1px rgba(125,125,243,.12);
+  overflow: hidden; transition: width .25s ease, height .25s ease, max-width .25s ease;
+  height: 100%; max-height: 100%; width: 100%;
+  display: flex; flex-direction: column;
+}
+.device-frame.is-device { height: var(--dh, 100%); max-height: calc(100% - 16px); margin: 8px; }
+#preview {
+  flex: 1; width: 100%; height: 100%; border: 0; background: #fff;
+}
+.empty-result {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  text-align: center; padding: 24px; color: var(--muted); font-size: 14px; line-height: 1.5;
+  pointer-events: none;
+}
+.empty-result.hidden { display: none; }
+#console-pane {
+  flex: 0 0 auto; max-height: 40%; display: flex; flex-direction: column;
+  border-top: 1px solid var(--line); background: #050814;
+}
+#console-pane.collapsed .console-body { display: none; }
+.console-head {
+  height: 28px; display: flex; align-items: center; gap: 8px; padding: 0 8px;
+  font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+}
+.console-head .badge { background: #3A1020; color: var(--danger); border-radius: 99px; padding: 0 6px; font-size: 10px; }
+.console-body { overflow: auto; max-height: 160px; font-family: var(--font-mono); font-size: 12px; padding: 4px 8px 10px; }
+.log-line { padding: 2px 0; border-bottom: 1px solid rgba(255,255,255,.04); white-space: pre-wrap; word-break: break-word; }
+.log-line.log { color: #D6DEF5; }
+.log-line.warn { color: var(--warn); }
+.log-line.error { color: var(--danger); }
+.log-line.info { color: var(--blue); }
+
+/* Overlays */
+.overlay {
+  position: fixed; inset: 0; background: rgba(5,8,16,.72); display: none;
+  align-items: center; justify-content: center; z-index: 80; padding: 16px;
+  backdrop-filter: blur(8px);
+}
+.overlay.show { display: flex; }
+.modal {
+  width: min(640px, 100%); max-height: calc(100% - 24px); overflow: auto;
+  background: var(--panel-2); border: 1px solid var(--line-2); border-radius: 16px;
+  padding: 22px 22px 18px; box-shadow: var(--shadow);
+}
+.modal h2 { margin: 0 0 6px; font-family: Sora, var(--font-ui); font-size: 20px; letter-spacing: -.03em; }
+.modal .sub, .modal p { color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+.modal .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.modal textarea, .modal .codebox {
+  width: 100%; min-height: 240px; resize: vertical; background: #070D1C;
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px;
+  font-family: var(--font-mono); font-size: 12px; line-height: 1.5; color: var(--text);
+}
+#toast {
+  position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%) translateY(16px);
+  background: #152038; border: 1px solid var(--line-2); color: var(--text);
+  padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 650;
+  opacity: 0; pointer-events: none; z-index: 100; transition: .2s ease;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+#toast.err { border-color: var(--danger); }
+#toast.ok { border-color: var(--ok); }
+
+.guide h3 { margin: 18px 0 6px; font-size: 14px; }
+.guide ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+.hist-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 8px 0; border-bottom: 1px solid var(--line);
+}
+.tour-card { width: min(420px, 100%); }
+.tour-spot {
+  position: fixed; z-index: 79; pointer-events: none;
+  border: 2px solid var(--blue); border-radius: 10px;
+  box-shadow: 0 0 0 9999px rgba(5,8,16,.7); display: none;
+}
+.tour-spot.show { display: block; }
+
+
+/* Menus, icon rows, overlay sidebar */
+.menu-wrap { position: relative; flex: 0 0 auto; }
+.menu {
+  position: absolute; top: calc(100% + 6px); right: 0;
+  min-width: 228px; background: var(--panel-2);
+  border: 1px solid var(--line); border-radius: 10px;
+  padding: 8px; box-shadow: var(--shadow); z-index: 40;
+  display: none; flex-direction: column; gap: 4px;
+}
+.menu-wrap.open .menu { display: flex; }
+.menu .menu-label {
+  font-size: 10px; font-weight: 800; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted); padding: 4px 8px 2px;
+}
+.menu .menu-item, .menu .text-btn.menu-item {
+  width: 100%; height: 32px; justify-content: flex-start;
+  padding: 0 10px; border: 1px solid transparent; background: transparent;
+  border-radius: 8px; font-size: 12.5px; font-weight: 650;
+}
+.menu .menu-item:hover { background: rgba(255,255,255,.06); }
+.menu .seg { margin: 0 4px 6px; }
+.menu .seg button { flex: 1; height: 28px; }
+.sb-icons { display: flex; align-items: center; gap: 8px; }
+.sb-icons .icon-btn {
+  width: 32px; height: 32px;
+  border: 1px solid var(--line); background: var(--panel-2); color: var(--muted);
+}
+.sb-icons .icon-btn:hover { color: var(--text); border-color: var(--line-2); }
+.sb-icons .seg { flex: 1; min-width: 0; }
+.sb-icons .seg button { flex: 1; height: 28px; padding: 0 6px; font-size: 11px; }
+#sidebar-mask {
+  display: none; position: absolute; inset: 0; z-index: 14;
+  background: rgba(5,8,16,.45);
+}
+#sidebar-mask.show { display: block; }
+.res-head .icon-btn { width: 32px; height: 32px; flex: 0 0 32px; color: var(--muted); }
+.res-head .icon-btn.on { background: rgba(1,178,253,.12); color: var(--blue); border-color: rgba(1,178,253,.3); }
+.res-head .seg button { height: 28px; padding: 0 10px; }
+#pen-title { margin: 0; }
+.topbar .text-btn, .topbar .icon-btn, .topbar .seg { flex: 0 0 auto; }
+
+@media (max-width: 1199px) {
+  #sidebar {
+    position: absolute; top: var(--top); bottom: 0; left: 0; z-index: 15;
+    height: auto; box-shadow: var(--shadow);
+  }
+}
+
+@media (max-width: 900px) {
+  #sidebar { position: absolute; top: var(--top); bottom: 0; left: 0; z-index: 15; height: auto; box-shadow: var(--shadow); }
+  #editors { height: 36%; flex-direction: column; }
+  .ed-pane { border-right: 0; border-bottom: 1px solid var(--line); min-height: 80px; }
+  .gutter-v { display: none; }
+  .topbar .hide-sm { display: none; }
+}
+
+.ed-head .text-btn { height: 24px; padding: 0 7px; font-size: 11px; letter-spacing: 0; text-transform: none; font-weight: 700; }
+
+
+.ed-pane { overflow: hidden; }
+#editors { overflow: hidden; }
+#ed-html, #ed-css, #ed-js { flex: 1; min-height: 0; position: relative; }
+.cm-s-mila.CodeMirror, .CodeMirror {
+  position: absolute !important;
+  inset: 0;
+  height: 100% !important;
+  width: 100%;
+}
+.CodeMirror-scroll { min-height: 0 !important; }
+#sidebar { overflow: hidden; }
+.sb-row { align-items: center; }
+.sb-row select { flex: 1 1 100%; min-width: 0; width: 100%; }
+.sb-tools .sb-row:nth-of-type(1) { flex-direction: column; align-items: stretch; }
+.sb-tools .sb-row:nth-of-type(1) select,
+.sb-tools .sb-row:nth-of-type(1) .text-btn { width: 100%; }
+.sb-row .text-btn { flex: 1 1 auto; justify-content: center; }
+#result { overflow: hidden; min-height: 0; }
+.res-head { flex-wrap: nowrap; overflow: auto hidden; }
+
+#pen-sort {
+  width: 100%; height: 28px; font-size: 11.5px; padding: 0 8px;
+  background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 7px; color: var(--text);
+}
+  </style>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button type="button" class="icon-btn" id="btn-sidebar" title="Show or hide My Pens">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="logo" title="Mila Code">
+        <img class="app-logo" src="data:image/webp;base64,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" width="32" height="32" alt="Mila's Growth Studio" decoding="async" />
+        Mila Code
+      </div>
+      <div class="seg" id="view-seg" title="Code or Canvas">
+        <button type="button" data-view="code" class="on">Code</button>
+        <button type="button" data-view="canvas">Canvas</button>
+      </div>
+      <input id="pen-title" type="text" maxlength="80" placeholder="Untitled pen" aria-label="Pen title" />
+      <span id="save-state" class="ok">Saved</span>
+      <div class="top-spacer"></div>
+      <button type="button" class="text-btn" id="btn-run" title="Run (Ctrl+Enter)">Run <span class="kbd hide-sm">Ctrl+Enter</span></button>
+      <button type="button" class="text-btn primary" id="btn-save" title="Save (Ctrl+S)">Save</button>
+      <div class="menu-wrap" id="more-wrap">
+        <button type="button" class="icon-btn" id="btn-more" title="More" aria-haspopup="true" aria-expanded="false" aria-controls="more-menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
+        </button>
+        <div class="menu" id="more-menu" role="menu">
+          <div class="menu-label">Run mode</div>
+          <div class="seg" id="run-seg" title="Auto-run as you type, or only when you press Run">
+            <button type="button" data-run="auto" class="on">Auto</button>
+            <button type="button" data-run="manual">Manual</button>
+          </div>
+          <button type="button" class="text-btn menu-item" id="btn-history" role="menuitem">History</button>
+          <button type="button" class="text-btn menu-item" id="btn-paste" role="menuitem">Paste full HTML</button>
+          <button type="button" class="text-btn menu-item" id="btn-download" role="menuitem">Download</button>
+          <button type="button" class="text-btn menu-item" id="btn-guide" role="menuitem">How to use</button>
+          <button type="button" class="text-btn menu-item" id="btn-tour" role="menuitem">Tour</button>
+        </div>
+      </div>
+    </header>
+    <div id="work">
+      <div id="sidebar-mask" hidden></div>
+      <aside id="sidebar">
+        <div class="sb-head">
+          <h2>My Pens</h2>
+          <button type="button" class="text-btn primary" id="btn-new">+ New</button>
+        </div>
+        <div class="sb-tools">
+          <div class="search">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9AA3C2" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
+            <input id="pen-search" type="search" placeholder="Search pens…" autocomplete="off" />
+          </div>
+          <select id="pen-sort" aria-label="Sort pens">
+            <option value="manual">Custom order</option>
+            <option value="newest">Newest</option>
+            <option value="name">Name</option>
+          </select>
+          <div class="sb-icons">
+            <button type="button" class="icon-btn" id="btn-export" title="Export JSON">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-import" title="Import JSON">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21V9"/><path d="M7 14l5-5 5 5"/><path d="M5 3h14"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-editors" title="Show all editors">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h16"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-reset-panels" title="Reset panels">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4v6h6"/><path d="M20 20v-6h-6"/><path d="M5 13a7 7 0 0 0 12.5 3M19 11A7 7 0 0 0 6.5 8"/></svg>
+            </button>
+            <div class="seg" id="list-view" title="List style">
+              <button type="button" class="on" data-list="compact">List</button>
+              <button type="button" data-list="preview">Cards</button>
+            </div>
+          </div>
+        </div>
+        <p class="sb-note">Pens are saved in this browser only. Export JSON for a backup you can keep or move.</p>
+        <div id="pen-list"></div>
+      </aside>
+      <div id="main">
+        <div id="editors">
+          <section class="ed-pane" data-kind="html" id="pane-html">
+            <div class="ed-head">
+              <span class="lab">HTML</span>
+              <label><input type="checkbox" id="inc-css" checked> CSS</label>
+              <label><input type="checkbox" id="inc-js" checked> JS</label>
+              <span class="grow"></span>
+              <button type="button" class="text-btn" data-copy="html" title="Copy HTML">Copy</button>
+              <button type="button" class="text-btn" data-collapse="html" title="Collapse or expand">▾</button>
+            </div>
+            <div id="ed-html"></div>
+          </section>
+          <div class="gutter-v" data-gutter="h1"></div>
+          <section class="ed-pane" data-kind="css" id="pane-css">
+            <div class="ed-head">
+              <span class="lab">CSS</span>
+              <span class="grow"></span>
+              <button type="button" class="text-btn" data-copy="css" title="Copy CSS">Copy</button>
+              <button type="button" class="text-btn" data-collapse="css" title="Collapse or expand">▾</button>
+            </div>
+            <div id="ed-css"></div>
+          </section>
+          <div class="gutter-v" data-gutter="h2"></div>
+          <section class="ed-pane" data-kind="js" id="pane-js">
+            <div class="ed-head">
+              <span class="lab">JS</span>
+              <span class="grow"></span>
+              <button type="button" class="text-btn" data-copy="js" title="Copy JS">Copy</button>
+              <button type="button" class="text-btn" data-collapse="js" title="Collapse or expand">▾</button>
+            </div>
+            <div id="ed-js"></div>
+          </section>
+        </div>
+        <div class="gutter-h" id="gutter-main"></div>
+        <section id="result">
+          <div class="res-head">
+            <span class="lab">Result</span>
+            <div class="seg" id="device-seg" title="Preview size">
+              <button type="button" data-device="computer" class="on">Computer</button>
+              <button type="button" data-device="tablet">Tablet</button>
+              <button type="button" data-device="phone">Phone</button>
+            </div>
+            <button type="button" class="icon-btn" id="btn-rotate" title="Rotate device">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M4 8l-2 2 2 2M20 16l2-2-2-2"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-visual" title="Visual edit — click text in the preview to change it">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-refresh" title="Run again">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v7h-7"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-reset-view" title="Reset device and size">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>
+            </button>
+            <span class="grow"></span>
+            <button type="button" class="icon-btn" id="btn-console" title="Console">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8l5 4-5 4"/><path d="M12 16h7"/></svg>
+            </button>
+          </div>
+          <div class="res-stage" id="res-stage">
+            <div class="device-frame" id="device-frame">
+              <iframe id="preview" title="Result preview" src="about:blank" referrerpolicy="no-referrer" sandbox="allow-scripts allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox"></iframe>
+            </div>
+            <div class="empty-result" id="empty-result">Your result shows up here. Start typing in the HTML, CSS or JS panels.</div>
+          </div>
+          <div id="console-pane" class="collapsed">
+            <div class="console-head">
+              <span>Console</span>
+              <span class="badge" id="console-badge" hidden>0</span>
+              <span class="grow"></span>
+              <button type="button" class="text-btn" id="btn-console-clear">Clear</button>
+              <button type="button" class="text-btn" id="btn-console-fold">Hide</button>
+            </div>
+            <div class="console-body" id="console-body"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="tour-spot" id="tour-spot"></div>
+
+  <div class="overlay" id="confirm-overlay">
+    <div class="modal" style="width:min(420px,100%)">
+      <h2 id="confirm-title">Please confirm</h2>
+      <p id="confirm-text"></p>
+      <div class="actions">
+        <button type="button" class="text-btn" id="confirm-no">Cancel</button>
+        <button type="button" class="text-btn primary" id="confirm-yes">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="guide-overlay">
+    <div class="modal guide">
+      <h2>How to use Mila Code</h2>
+      <p class="sub">A free, private code playground in your browser — HTML, CSS and JavaScript, with a live result. Nothing is sent to a server.</p>
+      <h3>Write and run</h3>
+      <ul>
+        <li>Type in the HTML, CSS and JS panels. With <b>Auto</b> on, the result updates as you type. With <b>Manual</b>, press <b>Run</b> or <b>Ctrl+Enter</b>.</li>
+        <li>The CSS and JS checkboxes on the HTML panel include or skip those panels in the preview.</li>
+        <li><b>Code</b> shows the editors and the result. <b>Canvas</b> hides the editors so you can focus on the preview.</li>
+        <li>Tab in the HTML panel expands simple abbreviations (for example <code>div.card</code> or <code>ul>li*3</code>).</li>
+      </ul>
+      <h3>Save your work</h3>
+      <ul>
+        <li>Press <b>Save</b> or <b>Ctrl+S</b>. Pens are stored in this browser only (localStorage).</li>
+        <li>Export JSON to keep a backup, then Import JSON to restore it on this or another device.</li>
+        <li>History keeps snapshots each time you save, so you can restore an earlier version of the current pen.</li>
+      </ul>
+      <h3>Bring code in, take it out</h3>
+      <ul>
+        <li><b>Paste full HTML</b> splits a complete page (including Mila Builder exports) into the HTML, CSS and JS panels.</li>
+        <li><b>Download</b> builds a single .html file you can open or drop into a HighLevel Custom Code element.</li>
+      </ul>
+      <h3>Preview tools</h3>
+      <ul>
+        <li>Computer, Tablet and Phone change the device frame. Rotate flips tablet and phone sizes.</li>
+        <li><b>Visual edit</b> lets you click text in the preview, change it, and write it back to the HTML panel. Auto-run pauses while it is on.</li>
+        <li>The console shows <code>console.log</code>, warnings and errors from the sandboxed result — not from this editor chrome.</li>
+      </ul>
+      <div class="actions">
+        <button type="button" class="text-btn" id="guide-tour">Take a short tour</button>
+        <button type="button" class="text-btn primary" id="guide-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="history-overlay">
+    <div class="modal">
+      <h2>Version history</h2>
+      <p class="sub">Snapshots are saved each time you press Save for this pen.</p>
+      <div id="history-list"></div>
+      <div class="actions">
+        <button type="button" class="text-btn" id="history-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="paste-overlay">
+    <div class="modal">
+      <h2>Paste full HTML</h2>
+      <p class="sub">Paste a complete HTML page. Style blocks become CSS, script blocks become JS, and the rest goes into the HTML panel. Useful for testing a Mila Builder export.</p>
+      <textarea id="paste-box" placeholder="<!DOCTYPE html>…" spellcheck="false"></textarea>
+      <div class="actions">
+        <button type="button" class="text-btn" id="paste-cancel">Cancel</button>
+        <button type="button" class="text-btn primary" id="paste-apply">Split into panels</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="export-overlay">
+    <div class="modal">
+      <h2 id="export-title">Export</h2>
+      <p class="sub" id="export-hint">Copy the text, or download the file. If a download is blocked inside an iframe, use Copy.</p>
+      <textarea id="export-box" readonly spellcheck="false" class="codebox"></textarea>
+      <div class="actions">
+        <button type="button" class="text-btn" id="export-close">Close</button>
+        <button type="button" class="text-btn" id="export-copy">Copy</button>
+        <button type="button" class="text-btn primary" id="export-download">Download file</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="tour-overlay">
+    <div class="modal tour-card" id="tour-card">
+      <h2 id="tour-title">Welcome</h2>
+      <p id="tour-text"></p>
+      <div class="actions">
+        <button type="button" class="text-btn" id="tour-skip">Skip</button>
+        <button type="button" class="text-btn primary" id="tour-next">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden />
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/mode/xml/xml.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/mode/javascript/javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/mode/css/css.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/mode/htmlmixed/htmlmixed.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/edit/closebrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/edit/closetag.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/edit/matchbrackets.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.18/addon/comment/comment.min.js"></script>
+  <script>
+(function () {
+  "use strict";
+
+  var STORAGE_KEY = "mila-code-pens-v1";
+  var MARKER = "mila-code-marker: 2026-11-18-logo";
+
+  function uid(prefix) {
+    return (prefix || "id") + "-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+  }
+  function now() { return Date.now(); }
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function slug(s) {
+    return String(s || "pen").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "pen";
+  }
+  function toast(msg, kind) {
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.className = "show " + (kind || "");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { t.className = ""; }, 2200);
+  }
+  function downloadFile(filename, text, mime) {
+    var blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { toast("Copied!", "ok"); }).catch(fallback);
+    }
+    return fallback();
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed"; ta.style.left = "-9999px";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast("Copied!", "ok"); }
+      catch (e) { toast("Copy failed. Select the text and copy it manually.", "err"); }
+      ta.remove();
+    }
+  }
+  function fmtTime(ts) {
+    var d = new Date(ts);
+    if (isNaN(d.getTime())) return "";
+    var diff = Date.now() - d.getTime();
+    if (diff < 60000) return "Just now";
+    if (diff < 3600000) return Math.floor(diff / 60000) + " min ago";
+    var today = new Date();
+    var sameDay = d.toDateString() === today.toDateString();
+    var time = d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    if (sameDay) return "Today " + time;
+    return d.toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }) + " · " + time;
+  }
+
+  function blankPen(title) {
+    return {
+      id: uid("pen"),
+      title: title || "Untitled",
+      html: "",
+      css: "",
+      js: "",
+      includeCss: true,
+      includeJs: true,
+      createdAt: now(),
+      updatedAt: now(),
+      order: now(),
+      history: []
+    };
+  }
+
+  function welcomePen() {
+    var p = blankPen("Build it, see it");
+    p.html = '<header class="hero">\n  <p class="kicker">Mila Code</p>\n  <h1>Build it, see it.</h1>\n  <p>A private playground for HTML, CSS and JavaScript.</p>\n  <button type="button" class="btn">Start a pen</button>\n</header>';
+    p.css = ':root { --blue: #01B2FD; --purple: #7D7DF3; --navy: #070D1C; }\n* { box-sizing: border-box; }\nbody {\n  margin: 0;\n  font-family: Georgia, serif;\n  background: var(--navy);\n  color: #F4F7FF;\n}\n.hero {\n  min-height: 100vh;\n  display: grid;\n  place-content: center;\n  text-align: center;\n  padding: 40px;\n  background:\n    radial-gradient(circle at 20% 20%, rgba(1,178,253,.25), transparent 40%),\n    radial-gradient(circle at 80% 0, rgba(125,125,243,.28), transparent 42%);\n}\n.kicker {\n  letter-spacing: .2em;\n  text-transform: uppercase;\n  color: var(--blue);\n  font-family: sans-serif;\n  font-size: 12px;\n}\nh1 { font-size: 64px; margin: .2em 0; letter-spacing: -.03em; }\np { color: #9AA3C2; font-size: 20px; }\n.btn {\n  display: inline-block;\n  margin-top: 18px;\n  background: linear-gradient(90deg, var(--blue), var(--purple));\n  color: var(--navy);\n  text-decoration: none;\n  font-family: sans-serif;\n  font-weight: 800;\n  padding: 12px 20px;\n  border-radius: 999px;\n}';
+    p.js = "console.log('Mila Code ready');";
+    return p;
+  }
+
+  function defaultState() {
+    var p = welcomePen();
+    return {
+      pens: [p],
+      currentId: p.id,
+      view: "code",
+      runMode: "auto",
+      device: "computer",
+      rotated: false,
+      visualEdit: false,
+      listView: "compact",
+      sort: "manual",
+      query: "",
+      sidebar: (typeof window !== "undefined" && window.innerWidth >= 1200),
+      editorsH: 0.45,
+      widths: [1, 1, 1],
+      collapsed: { html: false, css: false, js: false },
+      dirty: false
+    };
+  }
+
+  var state = defaultState();
+  var editors = { html: null, css: null, js: null };
+  var lastExport = { filename: "export.json", mime: "application/json;charset=utf-8", text: "" };
+  var runTimer = null;
+  var previewReady = false;
+
+  function currentPen() {
+    return state.pens.find(function (p) { return p.id === state.currentId; }) || state.pens[0];
+  }
+
+  function snapshotPen(pen) {
+    if (!pen) return;
+    pen.history = (pen.history || []).slice();
+    pen.history.push({
+      ts: now(),
+      title: pen.title,
+      html: pen.html,
+      css: pen.css,
+      js: pen.js,
+      includeCss: pen.includeCss,
+      includeJs: pen.includeJs
+    });
+    if (pen.history.length > 25) pen.history = pen.history.slice(-25);
+  }
+
+  function collectFromEditors() {
+    var pen = currentPen();
+    if (!pen || !editors.html) return;
+    pen.html = editors.html.getValue();
+    pen.css = editors.css.getValue();
+    pen.js = editors.js.getValue();
+    pen.includeCss = document.getElementById("inc-css").checked;
+    pen.includeJs = document.getElementById("inc-js").checked;
+    pen.title = document.getElementById("pen-title").value.trim() || "Untitled";
+  }
+
+  function persist(quiet) {
+    try {
+      collectFromEditors();
+      var payload = {
+        version: 1,
+        marker: MARKER,
+        pens: state.pens,
+        currentId: state.currentId,
+        view: state.view,
+        runMode: state.runMode,
+        device: state.device,
+        rotated: state.rotated,
+        listView: state.listView,
+        sort: state.sort,
+        sidebar: state.sidebar,
+        editorsH: state.editorsH,
+        widths: state.widths,
+        collapsed: state.collapsed
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      state.dirty = false;
+      setSaveState("Saved", "ok");
+    } catch (e) {
+      setSaveState("Save failed", "dirty");
+      if (!quiet) toast("Could not save to this browser. Export JSON as a backup.", "err");
+    }
+  }
+
+  function loadStored() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return false;
+      var data = JSON.parse(raw);
+      if (!data || !Array.isArray(data.pens) || !data.pens.length) return false;
+      var base = defaultState();
+      state.pens = data.pens;
+      state.currentId = data.currentId || data.pens[0].id;
+      if (!currentPen()) state.currentId = data.pens[0].id;
+      state.view = data.view || "code";
+      state.runMode = data.runMode || "auto";
+      state.device = data.device || "computer";
+      state.rotated = !!data.rotated;
+      state.listView = data.listView || "compact";
+      state.sort = data.sort || "manual";
+      state.sidebar = window.innerWidth >= 1200 ? data.sidebar !== false : false;
+      state.editorsH = data.editorsH || 0.45;
+      state.widths = data.widths || [1, 1, 1];
+      state.collapsed = Object.assign({ html: false, css: false, js: false }, data.collapsed || {});
+      state.dirty = false;
+      return true;
+    } catch (e) { return false; }
+  }
+
+  function setSaveState(label, kind) {
+    var el = document.getElementById("save-state");
+    el.textContent = label;
+    el.className = kind || "";
+  }
+  function markDirty() {
+    state.dirty = true;
+    setSaveState("Unsaved", "dirty");
+  }
+
+  function askConfirm(title, text, okLabel) {
+    return new Promise(function (resolve) {
+      document.getElementById("confirm-title").textContent = title;
+      document.getElementById("confirm-text").textContent = text;
+      document.getElementById("confirm-yes").textContent = okLabel || "Continue";
+      var ov = document.getElementById("confirm-overlay");
+      ov.classList.add("show");
+      function done(val) {
+        ov.classList.remove("show");
+        document.getElementById("confirm-yes").removeEventListener("click", onY);
+        document.getElementById("confirm-no").removeEventListener("click", onN);
+        ov.removeEventListener("click", onBg);
+        resolve(val);
+      }
+      function onY() { done(true); }
+      function onN() { done(false); }
+      function onBg(e) { if (e.target.id === "confirm-overlay") done(false); }
+      document.getElementById("confirm-yes").addEventListener("click", onY);
+      document.getElementById("confirm-no").addEventListener("click", onN);
+      ov.addEventListener("click", onBg);
+    });
+  }
+
+  /* ===== CodeMirror ===== */
+  function emmetExpand(cm) {
+    var cur = cm.getCursor();
+    var line = cm.getLine(cur.line);
+    var before = line.slice(0, cur.ch);
+    var m = before.match(/([a-zA-Z][\w-]*(?:[.#:][\w-]+)*)((?:>[a-zA-Z][\w-]*(?:[.#:][\w-]+)*)*)(?:\*(\d+))?$/);
+    if (!m) return false;
+    var startCh = cur.ch - m[0].length;
+    var count = m[3] ? Math.min(20, parseInt(m[3], 10)) : 1;
+    function node(abbr) {
+      var tag = (abbr.match(/^[\w-]+/) || ["div"])[0];
+      var cls = [];
+      var id = "";
+      var rest = abbr.slice(tag.length);
+      rest.replace(/([.#])([\w-]+)/g, function (_, kind, val) {
+        if (kind === ".") cls.push(val); else id = val;
+      });
+      var open = "<" + tag + (id ? ' id="' + id + '"' : "") + (cls.length ? ' class="' + cls.join(" ") + '"' : "") + ">";
+      return { open: open, close: "</" + tag + ">", tag: tag };
+    }
+    var parts = (m[1] + (m[2] || "")).split(">");
+    function build(i) {
+      var n = node(parts[i]);
+      if (i === parts.length - 1) return n.open + n.close;
+      return n.open + build(i + 1) + n.close;
+    }
+    var html = "";
+    for (var i = 0; i < count; i++) html += build(0) + (count > 1 ? "\n" : "");
+    cm.replaceRange(html, { line: cur.line, ch: startCh }, cur);
+    var firstClose = html.indexOf("></") >= 0 ? html.indexOf("></") + 1 : html.indexOf(">");
+    if (count === 1 && firstClose >= 0) {
+      cm.setCursor({ line: cur.line, ch: startCh + firstClose });
+    }
+    return true;
+  }
+
+  function makeEditor(host, mode, value) {
+    var cm = CodeMirror(host, {
+      value: value || "",
+      mode: mode,
+      theme: "mila",
+      lineNumbers: true,
+      lineWrapping: true,
+      indentUnit: 2,
+      tabSize: 2,
+      autoCloseBrackets: true,
+      autoCloseTags: true,
+      matchBrackets: true,
+      extraKeys: {
+        "Ctrl-Enter": function () { runPreview(true); },
+        "Cmd-Enter": function () { runPreview(true); },
+        "Ctrl-S": function (c) { savePen(); },
+        "Cmd-S": function () { savePen(); },
+        "Tab": function (cm) {
+          if (mode === "htmlmixed" && emmetExpand(cm)) return;
+          if (cm.somethingSelected()) cm.indentSelection("add");
+          else cm.replaceSelection("  ", "end");
+        }
+      }
+    });
+    cm.on("change", function () {
+      markDirty();
+      if (state.runMode === "auto" && !state.visualEdit) scheduleRun();
+      updateEmptyState();
+    });
+    return cm;
+  }
+
+  function scheduleRun() {
+    clearTimeout(runTimer);
+    runTimer = setTimeout(function () { runPreview(false); }, 350);
+  }
+
+  /* ===== Preview ===== */
+  function hookScript() {
+    return "<script>(function(){function send(type,args){try{parent.postMessage({source:'mila-code',type:type,args:args},'*');}catch(e){}}function fmt(a){try{return typeof a==='string'?a:(typeof a==='undefined'?'undefined':JSON.stringify(a));}catch(e){return String(a);}}['log','info','warn','error'].forEach(function(k){var orig=console[k];console[k]=function(){send(k,Array.prototype.map.call(arguments,fmt));if(orig)orig.apply(console,arguments);};});window.onerror=function(msg,src,line,col){send('error',[String(msg)+(line?(' ('+line+':'+col+')'):'')]);};window.addEventListener('unhandledrejection',function(e){send('error',[String(e.reason)]);});function blockSameFrame(href){if(href==null||href===''||href==='#'||String(href).charAt(0)==='#')return true;var low=String(href).trim().toLowerCase();if(low.indexOf('javascript:')===0)return true;try{var u=new URL(href,document.baseURI);if(u.protocol==='blob:'||u.protocol==='about:')return true;if((u.protocol==='http:'||u.protocol==='https:')&&(u.origin===location.origin||u.pathname==='/'||/code\\.html|index\\.html|mila-code/i.test(u.pathname)))return true;}catch(e){return true;}return false;}function frameTarget(el){var t=(el.getAttribute('target')||((document.querySelector('base')&&document.querySelector('base').getAttribute('target'))||'_self')||'_self').toLowerCase();return t;}document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a'):null;if(!a)return;var href=a.getAttribute('href');var t=frameTarget(a);if(t==='_self'||t===''||t==='_parent'||t==='_top'||blockSameFrame(href)){e.preventDefault();if(t!=='_blank'&&href&&!blockSameFrame(href)){try{window.open(href,'_blank','noopener');}catch(err){}}e.stopPropagation();}},true);document.addEventListener('submit',function(e){var f=e.target;if(!f)return;var action=f.getAttribute('action');var t=frameTarget(f);if(t!=='_blank'||blockSameFrame(action)){e.preventDefault();}},true);var visual=false;function extract(){var clone=document.body.cloneNode(true);clone.querySelectorAll('[data-mila-hook],[contenteditable]').forEach(function(n){if(n.hasAttribute('data-mila-hook'))n.remove();else n.removeAttribute('contenteditable');});return clone.innerHTML;}window.addEventListener('message',function(e){if(!e.data||e.data.source!=='mila-code-parent')return;if(e.data.type==='visual'){visual=!!e.data.on;if(!visual){document.querySelectorAll('[contenteditable]').forEach(function(n){n.removeAttribute('contenteditable');});}}});document.addEventListener('click',function(e){if(!visual)return;var t=e.target;if(!t||t===document.body||t===document.documentElement)return;if(t.closest&&t.closest('script,style,link,[data-mila-hook]'))return;e.preventDefault();e.stopPropagation();document.querySelectorAll('[contenteditable]').forEach(function(n){if(n!==t)n.removeAttribute('contenteditable');});t.setAttribute('contenteditable','true');t.focus();function push(){send('visual-html',[extract()]);}t.addEventListener('input',push);t.addEventListener('blur',function(){t.removeAttribute('contenteditable');push();},{once:true});},true);send('ready',[]);})();<\/script>";
+  }
+
+  function composePreviewDoc(pen, withHooks) {
+    var includeCss = pen.includeCss !== false;
+    var includeJs = pen.includeJs !== false;
+    var css = includeCss ? (pen.css || "") : "";
+    var js = includeJs ? (pen.js || "") : "";
+    var html = pen.html || "";
+    var hooks = withHooks ? hookScript() : "";
+    return "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<base target=\"_blank\">\n<style>\nhtml,body{margin:0;padding:0;}\n" + css + "\n</style>\n" + hooks + "\n</head>\n<body>\n" + html + "\n" + (js ? ("<script>\n" + js + "\n<\/script>") : "") + "\n</body>\n</html>\n";
+  }
+
+  function composeDownloadDoc(pen) {
+    return "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>" + esc(pen.title || "Mila Code") + "</title>\n<style>\n" + (pen.css || "") + "\n</style>\n</head>\n<body>\n" + (pen.html || "") + "\n" + (pen.js ? ("<script>\n" + pen.js + "\n<\/script>") : "") + "\n</body>\n</html>\n";
+  }
+
+  function isEmptyPen(pen) {
+    return !((pen.html || "").trim() || (pen.css || "").trim() || (pen.js || "").trim());
+  }
+
+  function updateEmptyState() {
+    var pen = currentPen();
+    if (editors.html) {
+      pen.html = editors.html.getValue();
+      pen.css = editors.css.getValue();
+      pen.js = editors.js.getValue();
+    }
+    document.getElementById("empty-result").classList.toggle("hidden", !isEmptyPen(pen));
+  }
+
+  function clearConsole() {
+    document.getElementById("console-body").innerHTML = "";
+    var badge = document.getElementById("console-badge");
+    badge.hidden = true;
+    badge.textContent = "0";
+  }
+  function addLog(type, args) {
+    var body = document.getElementById("console-body");
+    var line = document.createElement("div");
+    line.className = "log-line " + type;
+    line.textContent = (args || []).join(" ");
+    body.appendChild(line);
+    body.scrollTop = body.scrollHeight;
+    if (type === "error") {
+      var badge = document.getElementById("console-badge");
+      var n = (parseInt(badge.textContent, 10) || 0) + 1;
+      badge.textContent = String(n);
+      badge.hidden = false;
+      document.getElementById("console-pane").classList.remove("collapsed");
+    }
+  }
+
+  var previewBlobUrl = null;
+  var previewAssigning = false;
+
+  function isSafePreviewAddress(value) {
+    if (value == null || value === "") return false;
+    var v = String(value);
+    if (v === "about:blank" || v === "about:srcdoc") return true;
+    if (v.indexOf("blob:") === 0) return true;
+    if (v.indexOf("data:text/html") === 0) return true;
+    return false;
+  }
+
+  function blankPreviewDoc() {
+    return "<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><base target=\"_blank\"></head><body></body></html>";
+  }
+
+  function assignPreviewDocument(html) {
+    var frame = document.getElementById("preview");
+    if (!frame) return;
+    if (previewBlobUrl) {
+      try { URL.revokeObjectURL(previewBlobUrl); } catch (e) {}
+      previewBlobUrl = null;
+    }
+    var doc = html && String(html) ? String(html) : blankPreviewDoc();
+    previewAssigning = true;
+    try {
+      var currentSrc = frame.getAttribute("src") || "";
+      if (currentSrc && !isSafePreviewAddress(currentSrc)) {
+        frame.removeAttribute("src");
+      }
+    } catch (e) {}
+    try {
+      frame.srcdoc = doc;
+    } catch (err) {
+      try {
+        previewBlobUrl = URL.createObjectURL(new Blob([doc], { type: "text/html" }));
+        frame.removeAttribute("srcdoc");
+        frame.src = previewBlobUrl;
+      } catch (err2) {
+        previewAssigning = false;
+        throw err2;
+      }
+    }
+    setTimeout(function () { previewAssigning = false; }, 0);
+  }
+
+  function previewLooksLikeApp(frame) {
+    try {
+      var srcAttr = frame.getAttribute("src") || "";
+      if (srcAttr && !isSafePreviewAddress(srcAttr)) return true;
+    } catch (e) {}
+    try {
+      var href = frame.contentWindow && frame.contentWindow.location && String(frame.contentWindow.location.href || "");
+      if (href && !isSafePreviewAddress(href) && href.indexOf("about:") !== 0) return true;
+    } catch (e) {}
+    try {
+      var doc = frame.contentDocument;
+      var html = doc && doc.documentElement ? (doc.documentElement.innerHTML || "") : "";
+      if (/My Pens|mila-code-marker|id="btn-sidebar"|id="more-wrap"/.test(html)) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  function bindPreviewGuard() {
+    var frame = document.getElementById("preview");
+    frame.addEventListener("load", function () {
+      if (previewAssigning) return;
+      if (previewLooksLikeApp(frame)) {
+        var pen = currentPen();
+        assignPreviewDocument(isEmptyPen(pen) ? "" : composePreviewDoc(pen, true));
+      }
+    });
+  }
+
+  function runPreview(force) {
+    collectFromEditors();
+    var pen = currentPen();
+    updateEmptyState();
+    if (isEmptyPen(pen) && !force) {
+      assignPreviewDocument("");
+      return;
+    }
+    clearConsole();
+    previewReady = false;
+    assignPreviewDocument(composePreviewDoc(pen, true));
+    applyDevice();
+  }
+
+  function applyDevice() {
+    var frame = document.getElementById("device-frame");
+    var device = state.device || "computer";
+    var rot = !!state.rotated;
+    var sizes = { computer: [null, null], tablet: [768, 1024], phone: [390, 700] };
+    var s = sizes[device] || sizes.computer;
+    var w = s[0], h = s[1];
+    if (rot && w && h) { var t = w; w = h; h = t; }
+    document.querySelectorAll("#device-seg [data-device]").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-device") === device);
+    });
+    if (!w) {
+      frame.classList.remove("is-device");
+      frame.style.width = "100%";
+      frame.style.height = "100%";
+      frame.style.removeProperty("--dh");
+    } else {
+      frame.classList.add("is-device");
+      frame.style.width = w + "px";
+      frame.style.maxWidth = "100%";
+      frame.style.setProperty("--dh", h + "px");
+      frame.style.height = h + "px";
+    }
+  }
+
+  function postVisual(on) {
+    var frame = document.getElementById("preview");
+    try {
+      frame.contentWindow.postMessage({ source: "mila-code-parent", type: "visual", on: !!on }, "*");
+    } catch (e) {}
+    // also re-send shortly after load
+  }
+
+  /* ===== Render sidebar ===== */
+  function sortedPens() {
+    var q = (state.query || "").trim().toLowerCase();
+    var list = state.pens.slice();
+    if (q) list = list.filter(function (p) { return (p.title + " " + (p.html || "")).toLowerCase().indexOf(q) !== -1; });
+    if (state.sort === "newest") list.sort(function (a, b) { return (b.updatedAt || 0) - (a.updatedAt || 0); });
+    else if (state.sort === "name") list.sort(function (a, b) { return (a.title || "").localeCompare(b.title || ""); });
+    else list.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    return list;
+  }
+
+  function renderList() {
+    var host = document.getElementById("pen-list");
+    var list = sortedPens();
+    if (!list.length) {
+      host.innerHTML = '<p class="sb-note">No pens match that search.</p>';
+      return;
+    }
+    var preview = state.listView === "preview";
+    host.innerHTML = list.map(function (p) {
+      var on = p.id === state.currentId ? " on" : "";
+      var snip = preview ? '<div class="snip">' + esc((p.html || p.css || p.js || "").trim().split("\n").slice(0, 4).join("\n") || "(empty)") + "</div>" : "";
+      return '<article class="pen-card' + on + (preview ? " preview" : "") + '" draggable="true" data-pen="' + esc(p.id) + '">' +
+        '<div class="pt">' + esc(p.title || "Untitled") + "</div>" +
+        '<div class="pm">' + esc(fmtTime(p.updatedAt || p.createdAt)) + "</div>" +
+        snip +
+        '<div class="pa">' +
+        '<button type="button" data-act="view" data-pen="' + esc(p.id) + '">View</button>' +
+        '<button type="button" data-act="copy" data-pen="' + esc(p.id) + '">Copy</button>' +
+        '<button type="button" class="danger" data-act="delete" data-pen="' + esc(p.id) + '">Delete</button>' +
+        "</div></article>";
+    }).join("");
+  }
+
+  function applyChrome() {
+    document.getElementById("sidebar").classList.toggle("hidden", !state.sidebar);
+    document.getElementById("btn-sidebar").classList.toggle("on", !!state.sidebar);
+    var mask = document.getElementById("sidebar-mask");
+    if (mask) {
+      var overlay = !!state.sidebar && window.innerWidth < 1200;
+      mask.classList.toggle("show", overlay);
+      mask.hidden = !overlay;
+    }
+    document.querySelectorAll("#view-seg [data-view]").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-view") === state.view);
+    });
+    document.querySelectorAll("#run-seg [data-run]").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-run") === state.runMode);
+    });
+    document.getElementById("editors").classList.toggle("canvas-hide", state.view === "canvas");
+    document.getElementById("gutter-main").style.display = state.view === "canvas" ? "none" : "";
+    document.getElementById("btn-visual").classList.toggle("on", !!state.visualEdit);
+    document.getElementById("pen-sort").value = state.sort;
+    document.querySelectorAll("#list-view [data-list]").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-list") === state.listView);
+    });
+    var pen = currentPen();
+    if (pen) {
+      document.getElementById("pen-title").value = pen.title || "";
+      document.getElementById("inc-css").checked = pen.includeCss !== false;
+      document.getElementById("inc-js").checked = pen.includeJs !== false;
+    }
+    applyDevice();
+    applyLayout();
+    renderList();
+  }
+
+  function applyLayout() {
+    var editorsEl = document.getElementById("editors");
+    if (state.view !== "canvas") {
+      var main = document.getElementById("main");
+      var mainH = (main && main.clientHeight) || 0;
+      var gutterH = 6;
+      var minResult = 220;
+      if (mainH) minResult = Math.min(Math.max(220, Math.round(mainH * 0.4)), Math.max(160, mainH - 120));
+      var maxEditors = mainH ? Math.max(100, mainH - minResult - gutterH) : 9999;
+      var h = Math.max(0.18, Math.min(0.75, state.editorsH || 0.45));
+      var px = mainH ? Math.round(h * mainH) : 0;
+      if (px > maxEditors) px = maxEditors;
+      if (mainH && px < 90) px = Math.min(90, maxEditors);
+      if (px) {
+        editorsEl.style.height = px + "px";
+        editorsEl.style.maxHeight = maxEditors + "px";
+      } else {
+        editorsEl.style.height = (h * 100) + "%";
+      }
+      editorsEl.style.flex = "0 0 auto";
+    }
+    var kinds = ["html", "css", "js"];
+    var widths = state.widths || [1, 1, 1];
+    var vis = 0;
+    kinds.forEach(function (k, i) {
+      var pane = document.getElementById("pane-" + k);
+      var col = !!state.collapsed[k];
+      pane.classList.toggle("collapsed", col);
+      pane.style.flex = col ? "0 0 36px" : (String(widths[i] || 1) + " 1 0");
+      var btn = pane.querySelector("[data-collapse]");
+      if (btn) btn.textContent = col ? "▸" : "▾";
+      if (!col) vis++;
+    });
+    document.querySelectorAll(".gutter-v").forEach(function (g) { g.style.display = ""; });
+    if (editors.html) setTimeout(function () {
+      editors.html.refresh(); editors.css.refresh(); editors.js.refresh();
+    }, 0);
+  }
+
+  function loadPenIntoEditors(pen, run) {
+    if (!pen) return;
+    state.currentId = pen.id;
+    if (editors.html) {
+      editors.html.setValue(pen.html || "");
+      editors.css.setValue(pen.css || "");
+      editors.js.setValue(pen.js || "");
+    }
+    document.getElementById("pen-title").value = pen.title || "";
+    document.getElementById("inc-css").checked = pen.includeCss !== false;
+    document.getElementById("inc-js").checked = pen.includeJs !== false;
+    state.dirty = false;
+    setSaveState("Saved", "ok");
+    applyChrome();
+    if (run !== false) runPreview(true);
+  }
+
+  async function maybeSwitch(nextFn) {
+    collectFromEditors();
+    if (state.dirty) {
+      var ok = await askConfirm("Unsaved changes", "You have unsaved changes on this pen. Continue without saving?", "Continue");
+      if (!ok) return;
+    }
+    nextFn();
+  }
+
+  function savePen() {
+    collectFromEditors();
+    var pen = currentPen();
+    if (!pen) return;
+    snapshotPen(pen);
+    pen.updatedAt = now();
+    persist();
+    renderList();
+    toast("Saved in this browser.", "ok");
+  }
+
+  function newPen() {
+    maybeSwitch(function () {
+      var p = blankPen("Untitled");
+      var max = 0;
+      state.pens.forEach(function (x) { if (x.order > max) max = x.order; });
+      p.order = max + 1;
+      state.pens.push(p);
+      loadPenIntoEditors(p, true);
+      persist();
+    });
+  }
+
+  function duplicatePen(id) {
+    var src = state.pens.find(function (p) { return p.id === id; });
+    if (!src) return;
+    collectFromEditors();
+    var p = JSON.parse(JSON.stringify(src));
+    p.id = uid("pen");
+    p.title = (src.title || "Untitled") + " copy";
+    p.createdAt = now();
+    p.updatedAt = now();
+    p.order = (src.order || 0) + 0.1;
+    p.history = [];
+    state.pens.push(p);
+    loadPenIntoEditors(p, true);
+    persist();
+    toast("Pen copied.", "ok");
+  }
+
+  function deletePen(id) {
+    var p = state.pens.find(function (x) { return x.id === id; });
+    if (!p) return;
+    askConfirm("Delete this pen?", "“" + (p.title || "Untitled") + "” will be removed from this browser. This cannot be undone unless you have an exported backup.", "Delete").then(function (ok) {
+      if (!ok) return;
+      state.pens = state.pens.filter(function (x) { return x.id !== id; });
+      if (!state.pens.length) state.pens.push(blankPen("Untitled"));
+      if (state.currentId === id) loadPenIntoEditors(state.pens[0], true);
+      persist();
+      applyChrome();
+      toast("Pen deleted.", "ok");
+    });
+  }
+
+  function viewPen(id) {
+    if (id === state.currentId) return;
+    maybeSwitch(function () {
+      var p = state.pens.find(function (x) { return x.id === id; });
+      if (p) loadPenIntoEditors(p, true);
+    });
+  }
+
+  function reorderPens(fromId, toId, after) {
+    var list = state.pens.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    var from = list.findIndex(function (p) { return p.id === fromId; });
+    var to = list.findIndex(function (p) { return p.id === toId; });
+    if (from < 0 || to < 0 || from === to) return;
+    var item = list.splice(from, 1)[0];
+    var insert = to + (after ? 1 : 0);
+    if (from < insert) insert--;
+    list.splice(insert, 0, item);
+    list.forEach(function (p, i) { p.order = i + 1; });
+    state.sort = "manual";
+    persist();
+    applyChrome();
+  }
+
+  /* ===== Import / export / paste ===== */
+  function openExport(title, hint, filename, text, mime) {
+    lastExport = { filename: filename, mime: mime, text: text };
+    document.getElementById("export-title").textContent = title;
+    document.getElementById("export-hint").textContent = hint;
+    document.getElementById("export-box").value = text;
+    document.getElementById("export-overlay").classList.add("show");
+  }
+
+  function exportJSON() {
+    collectFromEditors();
+    var payload = JSON.stringify({ version: 1, marker: MARKER, exportedAt: new Date().toISOString(), pens: state.pens }, null, 2);
+    openExport("Export JSON", "This is a backup of all pens in this browser. Store it somewhere safe, then use Import JSON to restore it.", "mila-code-pens.json", payload, "application/json;charset=utf-8");
+  }
+
+  function importJSONText(raw, name) {
+    var data;
+    try { data = JSON.parse(raw); } catch (e) {
+      toast("That file is not valid JSON.", "err");
+      return;
+    }
+    var pens = Array.isArray(data) ? data : (data && data.pens);
+    if (!Array.isArray(pens) || !pens.length) {
+      toast("No pens found in that file.", "err");
+      return;
+    }
+    askConfirm("Import pens?", "Add " + pens.length + " pen(s) from “" + (name || "file") + "” into My Pens? Existing pens are kept. Matching IDs are updated.", "Import").then(function (ok) {
+      if (!ok) return;
+      pens.forEach(function (p) {
+        if (!p || typeof p !== "object") return;
+        var copy = {
+          id: p.id && !state.pens.some(function (x) { return x.id === p.id; }) ? p.id : uid("pen"),
+          title: p.title || "Imported",
+          html: p.html || "",
+          css: p.css || "",
+          js: p.js || "",
+          includeCss: p.includeCss !== false,
+          includeJs: p.includeJs !== false,
+          createdAt: p.createdAt || now(),
+          updatedAt: now(),
+          order: p.order || now(),
+          history: Array.isArray(p.history) ? p.history : []
+        };
+        var existing = state.pens.find(function (x) { return p.id && x.id === p.id; });
+        if (existing) Object.assign(existing, copy, { id: existing.id });
+        else state.pens.push(copy);
+      });
+      persist();
+      applyChrome();
+      toast("Pens imported.", "ok");
+    });
+  }
+
+  function splitFullHTML(raw) {
+    var doc;
+    try { doc = new DOMParser().parseFromString(raw, "text/html"); }
+    catch (e) { return null; }
+    var css = [];
+    doc.querySelectorAll("style").forEach(function (el) {
+      css.push(el.textContent || "");
+      el.remove();
+    });
+    var js = [];
+    doc.querySelectorAll("script").forEach(function (el) {
+      if (el.getAttribute("src")) { el.remove(); return; }
+      js.push(el.textContent || "");
+      el.remove();
+    });
+    var html = "";
+    if (doc.body) html = doc.body.innerHTML.trim();
+    else html = raw;
+    return { html: html, css: css.join("\n\n").trim(), js: js.join("\n\n").trim() };
+  }
+
+  function applySplit(parts) {
+    if (!parts) { toast("Could not parse that HTML.", "err"); return; }
+    editors.html.setValue(parts.html || "");
+    editors.css.setValue(parts.css || "");
+    editors.js.setValue(parts.js || "");
+    document.getElementById("inc-css").checked = true;
+    document.getElementById("inc-js").checked = true;
+    markDirty();
+    runPreview(true);
+    toast("Split into HTML, CSS and JS.", "ok");
+  }
+
+  /* ===== History ===== */
+  function renderHistory() {
+    var pen = currentPen();
+    var host = document.getElementById("history-list");
+    var items = (pen && pen.history) || [];
+    if (!items.length) {
+      host.innerHTML = '<p class="sub">No snapshots yet. Press Save to keep a version of this pen.</p>';
+      return;
+    }
+    host.innerHTML = items.slice().reverse().map(function (h, i) {
+      var idx = items.length - 1 - i;
+      return '<div class="hist-item"><div><b>' + esc(h.title || "Untitled") + "</b><div class=\"sub\" style=\"margin:0\">" + esc(fmtTime(h.ts)) + "</div></div>" +
+        '<button type="button" class="text-btn primary" data-restore="' + idx + '">Restore</button></div>';
+    }).join("");
+  }
+
+  function restoreHistory(idx) {
+    var pen = currentPen();
+    var h = pen && pen.history && pen.history[idx];
+    if (!h) return;
+    askConfirm("Restore this version?", "The current editor contents will be replaced with the snapshot from " + fmtTime(h.ts) + ". You can save afterwards.", "Restore").then(function (ok) {
+      if (!ok) return;
+      editors.html.setValue(h.html || "");
+      editors.css.setValue(h.css || "");
+      editors.js.setValue(h.js || "");
+      document.getElementById("inc-css").checked = h.includeCss !== false;
+      document.getElementById("inc-js").checked = h.includeJs !== false;
+      if (h.title) document.getElementById("pen-title").value = h.title;
+      markDirty();
+      runPreview(true);
+      document.getElementById("history-overlay").classList.remove("show");
+      toast("Version restored. Save to keep it.", "ok");
+    });
+  }
+
+  /* ===== Tour ===== */
+  var tourSteps = [
+    { title: "Welcome to Mila Code", text: "This is a private HTML, CSS and JavaScript playground. Your work stays in this browser unless you export a JSON backup.", el: ".logo" },
+    { title: "My Pens", text: "Create, search, sort, copy and delete pens here. Drag cards to set a manual order. Export and import JSON to back up your library.", el: "#sidebar" },
+    { title: "The editors", text: "Write in HTML, CSS and JS. Each panel can be copied or collapsed, and the HTML panel can include or skip CSS and JS in the preview.", el: "#editors" },
+    { title: "The result", text: "Press Run or Ctrl+Enter. Switch Computer, Tablet or Phone, rotate the frame, or turn on Visual edit to click text in the preview and send it back to HTML.", el: "#result" },
+    { title: "Save and history", text: "Ctrl+S saves the current pen and takes a snapshot. Open History to restore an earlier version. Download a single .html file when you are ready to use it elsewhere.", el: "#btn-save" }
+  ];
+  var tourIndex = 0;
+
+  function placeTour() {
+    var step = tourSteps[tourIndex];
+    document.getElementById("tour-title").textContent = step.title;
+    document.getElementById("tour-text").textContent = step.text;
+    document.getElementById("tour-next").textContent = tourIndex === tourSteps.length - 1 ? "Done" : "Next";
+    var spot = document.getElementById("tour-spot");
+    var el = document.querySelector(step.el);
+    if (!el || (step.el === "#sidebar" && !state.sidebar)) {
+      spot.classList.remove("show");
+      return;
+    }
+    var r = el.getBoundingClientRect();
+    spot.style.top = Math.max(8, r.top - 6) + "px";
+    spot.style.left = Math.max(8, r.left - 6) + "px";
+    spot.style.width = r.width + 12 + "px";
+    spot.style.height = r.height + 12 + "px";
+    spot.classList.add("show");
+  }
+  function openTour() {
+    if (!state.sidebar) { state.sidebar = true; applyChrome(); }
+    if (state.view === "canvas") { state.view = "code"; applyChrome(); }
+    tourIndex = 0;
+    document.getElementById("tour-overlay").classList.add("show");
+    placeTour();
+  }
+  function closeTour() {
+    document.getElementById("tour-overlay").classList.remove("show");
+    document.getElementById("tour-spot").classList.remove("show");
+  }
+
+  /* ===== Events ===== */
+  function closeOverlays() {
+    ["confirm-overlay", "guide-overlay", "history-overlay", "paste-overlay", "export-overlay", "tour-overlay"].forEach(function (id) {
+      document.getElementById(id).classList.remove("show");
+    });
+    document.getElementById("tour-spot").classList.remove("show");
+    closeMenus();
+  }
+
+  function closeMenus() {
+    document.querySelectorAll(".menu-wrap.open").forEach(function (w) { w.classList.remove("open"); });
+    var more = document.getElementById("btn-more");
+    if (more) more.setAttribute("aria-expanded", "false");
+  }
+
+  function bind() {
+    document.getElementById("btn-sidebar").addEventListener("click", function () {
+      state.sidebar = !state.sidebar;
+      applyChrome();
+    });
+    var mask = document.getElementById("sidebar-mask");
+    if (mask) mask.addEventListener("click", function () {
+      state.sidebar = false;
+      applyChrome();
+    });
+    document.getElementById("btn-more").addEventListener("click", function (e) {
+      e.stopPropagation();
+      var wrap = document.getElementById("more-wrap");
+      var open = !wrap.classList.contains("open");
+      closeMenus();
+      wrap.classList.toggle("open", open);
+      document.getElementById("btn-more").setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (!e.target.closest(".menu-wrap")) closeMenus();
+    });
+    document.getElementById("more-menu").addEventListener("click", function (e) {
+      if (e.target.closest("button") && !e.target.closest("#run-seg")) closeMenus();
+    });
+    document.getElementById("view-seg").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-view]");
+      if (!b) return;
+      state.view = b.getAttribute("data-view");
+      applyChrome();
+      refreshEditors();
+    });
+    document.getElementById("run-seg").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-run]");
+      if (!b) return;
+      state.runMode = b.getAttribute("data-run");
+      applyChrome();
+      if (state.runMode === "auto") runPreview(true);
+    });
+    document.getElementById("btn-run").addEventListener("click", function () { runPreview(true); });
+    document.getElementById("btn-save").addEventListener("click", savePen);
+    document.getElementById("btn-history").addEventListener("click", function () { renderHistory(); document.getElementById("history-overlay").classList.add("show"); });
+    document.getElementById("history-close").addEventListener("click", function () { document.getElementById("history-overlay").classList.remove("show"); });
+    document.getElementById("history-list").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-restore]");
+      if (b) restoreHistory(Number(b.getAttribute("data-restore")));
+    });
+    document.getElementById("btn-guide").addEventListener("click", function () { document.getElementById("guide-overlay").classList.add("show"); });
+    document.getElementById("guide-close").addEventListener("click", function () { document.getElementById("guide-overlay").classList.remove("show"); });
+    document.getElementById("guide-tour").addEventListener("click", function () {
+      document.getElementById("guide-overlay").classList.remove("show");
+      openTour();
+    });
+    document.getElementById("btn-tour").addEventListener("click", openTour);
+    document.getElementById("tour-skip").addEventListener("click", closeTour);
+    document.getElementById("tour-next").addEventListener("click", function () {
+      if (tourIndex >= tourSteps.length - 1) { closeTour(); return; }
+      tourIndex += 1;
+      placeTour();
+    });
+    document.getElementById("btn-new").addEventListener("click", newPen);
+    document.getElementById("pen-search").addEventListener("input", function (e) { state.query = e.target.value; renderList(); });
+    document.getElementById("pen-sort").addEventListener("change", function (e) { state.sort = e.target.value; renderList(); });
+    document.getElementById("btn-export").addEventListener("click", exportJSON);
+    document.getElementById("btn-import").addEventListener("click", function () { document.getElementById("import-file").click(); });
+    document.getElementById("import-file").addEventListener("change", function (e) {
+      var file = e.target.files && e.target.files[0];
+      e.target.value = "";
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () { importJSONText(String(reader.result || ""), file.name); };
+      reader.readAsText(file);
+    });
+    document.getElementById("btn-editors").addEventListener("click", function () {
+      state.view = "code";
+      state.collapsed = { html: false, css: false, js: false };
+      applyChrome();
+      refreshEditors();
+    });
+    document.getElementById("btn-reset-panels").addEventListener("click", function () {
+      state.view = "code";
+      state.editorsH = 0.45;
+      state.widths = [1, 1, 1];
+      state.collapsed = { html: false, css: false, js: false };
+      applyChrome();
+      refreshEditors();
+    });
+    document.getElementById("list-view").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-list]");
+      if (!b) return;
+      state.listView = b.getAttribute("data-list");
+      applyChrome();
+    });
+    document.getElementById("pen-list").addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-act]");
+      if (btn) {
+        var id = btn.getAttribute("data-pen");
+        var act = btn.getAttribute("data-act");
+        if (act === "view") viewPen(id);
+        if (act === "copy") duplicatePen(id);
+        if (act === "delete") deletePen(id);
+        return;
+      }
+      var card = e.target.closest("[data-pen]");
+      if (card) viewPen(card.getAttribute("data-pen"));
+    });
+    var dragId = null;
+    document.getElementById("pen-list").addEventListener("dragstart", function (e) {
+      var card = e.target.closest("[data-pen]");
+      if (!card) return;
+      dragId = card.getAttribute("data-pen");
+      card.classList.add("dragging");
+      e.dataTransfer.setData("text/plain", dragId);
+    });
+    document.getElementById("pen-list").addEventListener("dragend", function (e) {
+      var card = e.target.closest("[data-pen]");
+      if (card) card.classList.remove("dragging");
+      dragId = null;
+    });
+    document.getElementById("pen-list").addEventListener("dragover", function (e) {
+      if (!dragId) return;
+      e.preventDefault();
+    });
+    document.getElementById("pen-list").addEventListener("drop", function (e) {
+      var card = e.target.closest("[data-pen]");
+      if (!card || !dragId) return;
+      e.preventDefault();
+      var rect = card.getBoundingClientRect();
+      reorderPens(dragId, card.getAttribute("data-pen"), e.clientY > rect.top + rect.height / 2);
+    });
+
+    document.querySelectorAll("[data-copy]").forEach(function (b) {
+      b.addEventListener("click", function (e) {
+        e.preventDefault();
+        var k = b.getAttribute("data-copy");
+        copyText(editors[k].getValue());
+      });
+    });
+    document.querySelectorAll("[data-collapse]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var k = b.getAttribute("data-collapse");
+        state.collapsed[k] = !state.collapsed[k];
+        applyLayout();
+      });
+    });
+    document.getElementById("inc-css").addEventListener("change", function () { markDirty(); if (state.runMode === "auto") runPreview(true); });
+    document.getElementById("inc-js").addEventListener("change", function () { markDirty(); if (state.runMode === "auto") runPreview(true); });
+    document.getElementById("pen-title").addEventListener("input", function () { markDirty(); });
+    document.getElementById("pen-title").addEventListener("change", function () {
+      collectFromEditors();
+      renderList();
+    });
+
+    document.getElementById("device-seg").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-device]");
+      if (!b) return;
+      state.device = b.getAttribute("data-device");
+      if (state.device === "computer") state.rotated = false;
+      applyDevice();
+    });
+    document.getElementById("btn-rotate").addEventListener("click", function () {
+      if (state.device === "computer") state.device = "phone";
+      state.rotated = !state.rotated;
+      applyDevice();
+    });
+    document.getElementById("btn-visual").addEventListener("click", function () {
+      state.visualEdit = !state.visualEdit;
+      applyChrome();
+      postVisual(state.visualEdit);
+      if (!state.visualEdit && state.runMode === "auto") { /* keep current preview */ }
+    });
+    document.getElementById("btn-refresh").addEventListener("click", function () { runPreview(true); });
+    document.getElementById("btn-reset-view").addEventListener("click", function () {
+      state.device = "computer";
+      state.rotated = false;
+      applyDevice();
+    });
+    document.getElementById("btn-console").addEventListener("click", function () {
+      document.getElementById("console-pane").classList.toggle("collapsed");
+    });
+    document.getElementById("btn-console-fold").addEventListener("click", function () {
+      document.getElementById("console-pane").classList.add("collapsed");
+    });
+    document.getElementById("btn-console-clear").addEventListener("click", clearConsole);
+
+    document.getElementById("btn-paste").addEventListener("click", function () {
+      document.getElementById("paste-box").value = "";
+      document.getElementById("paste-overlay").classList.add("show");
+      document.getElementById("paste-box").focus();
+    });
+    document.getElementById("paste-cancel").addEventListener("click", function () { document.getElementById("paste-overlay").classList.remove("show"); });
+    document.getElementById("paste-apply").addEventListener("click", function () {
+      var raw = document.getElementById("paste-box").value;
+      var parts = splitFullHTML(raw);
+      document.getElementById("paste-overlay").classList.remove("show");
+      applySplit(parts);
+    });
+    document.getElementById("btn-download").addEventListener("click", function () {
+      collectFromEditors();
+      var pen = currentPen();
+      var html = composeDownloadDoc(pen);
+      openExport("Download HTML", "A complete page with your CSS and JS inlined. Copy it, or download the file. Paste into a HighLevel Custom Code element if you like.", slug(pen.title) + ".html", html, "text/html;charset=utf-8");
+    });
+    document.getElementById("export-close").addEventListener("click", function () { document.getElementById("export-overlay").classList.remove("show"); });
+    document.getElementById("export-copy").addEventListener("click", function () { copyText(document.getElementById("export-box").value); });
+    document.getElementById("export-download").addEventListener("click", function () {
+      downloadFile(lastExport.filename, document.getElementById("export-box").value, lastExport.mime);
+      toast("If the file didn't download, copy the text instead.", "ok");
+    });
+
+    document.addEventListener("keydown", function (e) {
+      var meta = e.metaKey || e.ctrlKey;
+      if (meta && e.key.toLowerCase() === "s") { e.preventDefault(); savePen(); }
+      if (meta && e.key === "Enter") { e.preventDefault(); runPreview(true); }
+      if (e.key === "Escape") closeOverlays();
+    });
+
+    window.addEventListener("message", function (e) {
+      var data = e.data;
+      if (!data || data.source !== "mila-code") return;
+      if (data.type === "ready") {
+        previewReady = true;
+        if (state.visualEdit) postVisual(true);
+        return;
+      }
+      if (data.type === "visual-html") {
+        var html = (data.args && data.args[0]) || "";
+        if (editors.html.getValue() !== html) {
+          var cursor = editors.html.getCursor();
+          editors.html.setValue(html);
+          editors.html.setCursor(cursor);
+          markDirty();
+        }
+        return;
+      }
+      addLog(data.type, data.args || []);
+    });
+
+    bindGutters();
+    window.addEventListener("resize", function () { refreshEditors(); if (document.getElementById("tour-overlay").classList.contains("show")) placeTour(); });
+  }
+
+  function refreshEditors() {
+    if (!editors.html) return;
+    setTimeout(function () {
+      editors.html.refresh(); editors.css.refresh(); editors.js.refresh();
+    }, 30);
+  }
+
+  function bindGutters() {
+    var dragging = null;
+    function start(kind, ev) {
+      ev.preventDefault();
+      dragging = { kind: kind, x: ev.clientX, y: ev.clientY, widths: state.widths.slice(), h: state.editorsH };
+      ev.target.classList.add("drag");
+    }
+    document.querySelectorAll(".gutter-v").forEach(function (g) {
+      g.addEventListener("mousedown", function (e) { start(g.getAttribute("data-gutter"), e); });
+    });
+    document.getElementById("gutter-main").addEventListener("mousedown", function (e) { start("main", e); });
+    window.addEventListener("mousemove", function (e) {
+      if (!dragging) return;
+      var main = document.getElementById("main").getBoundingClientRect();
+      if (dragging.kind === "main") {
+        var y = e.clientY - main.top;
+        state.editorsH = Math.max(0.18, Math.min(0.75, y / main.height));
+        applyLayout();
+        return;
+      }
+      var eds = document.getElementById("editors").getBoundingClientRect();
+      var x = e.clientX - eds.left;
+      var total = (state.widths[0] + state.widths[1] + state.widths[2]) || 3;
+      var left = 0, mid = 0, right = 0;
+      if (dragging.kind === "h1") {
+        left = Math.max(0.15, Math.min(0.7, x / eds.width));
+        var rest = 1 - left;
+        var ratio = (dragging.widths[1] + dragging.widths[2]) || 2;
+        mid = rest * (dragging.widths[1] / ratio);
+        right = rest * (dragging.widths[2] / ratio);
+        state.widths = [left, mid, right];
+      } else {
+        var w0 = dragging.widths[0] / total;
+        left = w0;
+        var after = 1 - left;
+        mid = Math.max(0.15, Math.min(after - 0.15, (x / eds.width) - left));
+        right = after - mid;
+        state.widths = [left, mid, right];
+      }
+      applyLayout();
+    });
+    window.addEventListener("mouseup", function () {
+      if (!dragging) return;
+      document.querySelectorAll(".gutter-v, .gutter-h").forEach(function (g) { g.classList.remove("drag"); });
+      dragging = null;
+      persist(true);
+    });
+  }
+
+  function initEditors() {
+    var pen = currentPen();
+    editors.html = makeEditor(document.getElementById("ed-html"), "htmlmixed", pen.html || "");
+    editors.css = makeEditor(document.getElementById("ed-css"), "css", pen.css || "");
+    editors.js = makeEditor(document.getElementById("ed-js"), "javascript", pen.js || "");
+    editors.html.setValue(pen.html || "");
+    editors.css.setValue(pen.css || "");
+    editors.js.setValue(pen.js || "");
+  }
+
+  function init() {
+    loadStored();
+    initEditors();
+    bind();
+    bindPreviewGuard();
+    applyChrome();
+    state.dirty = false;
+    setSaveState("Saved", "ok");
+    refreshEditors();
+    setTimeout(refreshEditors, 50);
+    setTimeout(refreshEditors, 200);
+    runPreview(true);
+    window.MilaCode = {
+      getState: function () { collectFromEditors(); return state; },
+      getPen: function () { collectFromEditors(); return currentPen(); },
+      run: function () { runPreview(true); },
+      save: savePen,
+      setValues: function (html, css, js) {
+        editors.html.setValue(html || "");
+        editors.css.setValue(css || "");
+        editors.js.setValue(js || "");
+      },
+      splitHTML: splitFullHTML,
+      compose: function () { collectFromEditors(); return composeDownloadDoc(currentPen()); },
+      storageKey: STORAGE_KEY
+    };
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+
+  </script>
+</body>
+</html>
